@@ -1,0 +1,5 @@
+Fonction f()
+    Avancer 10;
+
+BaisserPinceau;
+f(10);

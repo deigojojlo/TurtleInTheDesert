@@ -1,0 +1,15 @@
+Fonction f()
+Debut
+    Var x = 100;
+    Avancer x;
+Fin;
+
+Fonction g()
+Debut
+    f();
+    Tourner 90;
+    Avancer x;
+Fin;
+BaisserPinceau;
+f();
+g();

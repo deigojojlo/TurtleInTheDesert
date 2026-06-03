@@ -1,0 +1,41 @@
+Var nbStep = 2 ** 16;
+Var dragonLen = 2;
+Avancer -220;
+Tourner 90;
+Avancer 200;
+Tourner -90;
+BaisserPinceau;
+Avancer dragonLen;
+
+Var d;
+Var k;
+Var c;
+Pour n=1 à (nbStep+1)
+Debut
+    Var y = 67;
+    c = (4 * n) / nbStep;
+    Si c == 0 Alors
+        CouleurPinceau bleu
+    Sinon
+        Si c == 1 Alors
+        CouleurPinceau rouge
+        Sinon
+            Si c == 2 Alors
+            CouleurPinceau vert
+            Sinon CouleurPinceau noir;
+    k = n;
+    Tant que ((k mod 2) == 0) Faire
+    Debut
+        k = k / 2;
+    Fin;
+
+    d = k mod 4;
+
+    Si d == 1 Alors
+        Tourner 90
+    Sinon
+        Tourner -90;
+    
+    Avancer dragonLen;
+
+Fin;

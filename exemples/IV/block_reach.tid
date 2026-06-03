@@ -1,0 +1,15 @@
+BaisserPinceau;
+Var y = 0;
+Repeter 1 Fois
+Debut
+    Var x = 150;
+    Repeter 10 Fois
+    Debut
+        Tourner 50;
+        Avancer x;
+        x = x - 9;
+    Fin;
+Fin;
+CouleurPinceau rouge;
+
+    

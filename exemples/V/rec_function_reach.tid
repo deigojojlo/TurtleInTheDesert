@@ -1,0 +1,10 @@
+Fonction f(n)
+Debut
+    Avancer x*n;
+    Tourner 10;
+    Si n == 10 Alors Var y = bleu;
+    Si n > 2 Alors f(n-2);
+Fin;
+Var x=10;
+BaisserPinceau;
+f(10);

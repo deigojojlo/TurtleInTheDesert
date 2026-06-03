@@ -1,0 +1,9 @@
+fun f(n){
+	Avancer (x * n);
+	Tourner 10;
+	IF ((n == 10)) THEN (Var y = Couleur blue);
+	IF ((n > 2)) THEN (f((n - 2)));
+};
+Var x = 10;
+BaisserPinceau;
+f(10);

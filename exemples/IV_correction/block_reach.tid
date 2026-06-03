@@ -1,0 +1,13 @@
+BaisserPinceau;
+Var y = 0;
+FOR 1 DO
+{
+	Var x = 150;
+	FOR 10 DO
+	{
+		Tourner 50;
+		Avancer x;
+		x = (x - 9);
+	};
+};
+CouleurPinceau Couleur red;

@@ -1,0 +1,9 @@
+BaisserPinceau;
+Repeter 10 Fois
+Debut
+    Var x = 19;
+    Debut
+        Avancer x;
+        Tourner 10;
+    Fin;
+Fin;

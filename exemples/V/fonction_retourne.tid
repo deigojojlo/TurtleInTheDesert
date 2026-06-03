@@ -1,0 +1,24 @@
+Var y = 100;
+Var z = 100;
+Fonction g()
+Debut
+    x = 0;
+Fin;
+Fonction f(n)
+Debut
+    y = 0;
+    y=0;
+    Retourne n**2 ;
+Fin;
+BaisserPinceau;
+Var x = 2*f(10);
+Avancer x;
+Tourner 90;
+Tourner 90;
+Avancer y;
+Var a;
+g();
+a=10;
+Avancer a;
+Tourner 90;
+Avancer z;

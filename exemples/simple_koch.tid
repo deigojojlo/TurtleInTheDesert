@@ -1,0 +1,43 @@
+Avancer 200;
+Tourner 90;
+Avancer 350;
+Tourner 180;
+BaisserPinceau;
+CouleurPinceau bleu;
+LargeurPinceau 1;
+Var longueur = 100;
+Var profondeur = 3;
+Fonction koch(n,size)
+Debut
+    Debut
+        Si n == 1
+            Alors Avancer size
+        Sinon
+            koch(n-1,size/3);
+        Tourner 60;
+        Si n == 1
+            Alors Avancer size
+        Sinon
+            koch(n-1,size/3);
+        Tourner -120;
+        Si n == 1
+            Alors Avancer size
+        Sinon
+            koch(n-1,size/3);
+        Tourner 60;
+        Si n == 1
+            Alors Avancer size
+        Sinon
+            koch(n-1,size/3);
+    Fin;
+Fin;
+Fonction koch2(n,size)
+Debut
+    Repeter 3 Fois
+    Debut
+        koch(n-1,size);
+        Tourner -120;
+    Fin;
+Fin;
+
+koch2(5,200);

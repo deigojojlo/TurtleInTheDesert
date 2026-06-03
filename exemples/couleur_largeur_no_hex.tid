@@ -1,0 +1,10 @@
+CouleurPinceau vert;
+LargeurPinceau 5;
+BaisserPinceau ;
+Avancer 50;
+Tourner 120;
+CouleurPinceau bleu;
+Avancer 50;
+Tourner 120;
+CouleurPinceau 940993;
+Avancer 50;

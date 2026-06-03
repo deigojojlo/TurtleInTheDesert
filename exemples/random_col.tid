@@ -1,0 +1,3 @@
+BaisserPinceau;
+CouleurPinceau randList(bleu,vert,rouge,jaune);
+Avancer 100;

@@ -1,0 +1,8 @@
+BaisserPinceau;
+Avancer 10*10;
+Tourner 90;
+Avancer 90+10;
+Tourner 90;
+Avancer 1000/10;
+Tourner 90;
+Avancer 110-10;

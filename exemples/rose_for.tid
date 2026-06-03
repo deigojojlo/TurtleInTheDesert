@@ -1,0 +1,11 @@
+BaisserPinceau;
+Var angle = -36;
+Repeter 10 Fois
+Debut
+    Tourner -angle;
+    Repeter 5 Fois
+    Debut
+        Avancer 108;
+        Tourner 72;
+    Fin;
+Fin;

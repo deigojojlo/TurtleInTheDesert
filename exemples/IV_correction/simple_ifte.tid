@@ -1,0 +1,4 @@
+BaisserPinceau;
+Var x = 9;
+IF ((x == 10)) THEN (CouleurPinceau Couleur blue) ELSE (CouleurPinceau Couleur red);
+Avancer 100;

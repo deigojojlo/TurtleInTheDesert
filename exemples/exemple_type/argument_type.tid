@@ -1,0 +1,9 @@
+Var x = 100;
+Var y = vert;
+Fonction f(long,coul)
+Debut
+    BaisserPinceau;
+    CouleurPinceau coul;
+    Avancer long;
+Fin;
+f(2*x,y);

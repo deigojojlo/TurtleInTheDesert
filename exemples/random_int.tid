@@ -1,0 +1,6 @@
+# Un premier pour commencer
+# Un deuxieme
+BaisserPinceau; # Ceci est un commentaire
+Avancer 10 * randBound(1,10); # Et là aussi
+Tourner 90; Avancer 100;
+# Un dernier pour la route

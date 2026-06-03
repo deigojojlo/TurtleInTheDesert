@@ -1,0 +1,7 @@
+BaisserPinceau;
+Var x = 9;
+Si x == 10 Alors
+    CouleurPinceau bleu
+Sinon
+    CouleurPinceau rouge;
+Avancer 100;

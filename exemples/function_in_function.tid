@@ -1,0 +1,16 @@
+Fonction c()
+Debut
+    b();
+Fin;
+Fonction a()
+Debut
+    Fonction b()
+    Debut
+    CouleurPinceau bleu;
+    Fin;
+    b();
+    Avancer 10;
+Fin;
+BaisserPinceau ;
+a();
+b();

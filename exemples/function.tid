@@ -1,0 +1,6 @@
+Fonction main(n)
+Debut
+    Si n > 1 Alors main(n-1);
+    Avancer n;
+Fin;
+main(3);

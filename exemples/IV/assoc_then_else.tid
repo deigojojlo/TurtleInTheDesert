@@ -1,0 +1,7 @@
+BaisserPinceau;
+Si vrai Alors
+    Si faux Alors
+        CouleurPinceau vert
+    Sinon
+        CouleurPinceau bleu;
+Avancer 100;

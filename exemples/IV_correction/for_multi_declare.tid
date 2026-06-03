@@ -1,0 +1,9 @@
+BaisserPinceau;
+FOR 10 DO
+{
+	Var x = 19;
+		{
+		Avancer x;
+		Tourner 10;
+	};
+};

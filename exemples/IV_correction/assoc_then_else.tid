@@ -1,0 +1,3 @@
+BaisserPinceau;
+IF (true) THEN (IF (false) THEN (CouleurPinceau Couleur green) ELSE (CouleurPinceau Couleur blue));
+Avancer 100;
